@@ -66,7 +66,7 @@ def solve_one(n, grid, cons):
         for i in empties:
             if vals[i] == 0:
                 mask = candidates(i)
-                cnt = bin(mask).count("1")
+                cnt = mask.bit_count()
                 if cnt == 0:
                     return False
                 if cnt < best_count:
